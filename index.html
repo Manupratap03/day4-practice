@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 4</title>
+</head>
+
+<body>
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <title>Day 4</title>
+    </head>
+
+    <body>
+
+        <input id="nameInput" oninput="showName()" placeholder="Enter name">
+        <h2 id="output"></h2>
+
+        <button onclick="checkName()">Check</button>
+
+        <script>
+            function showName() {
+                let name = document.getElementById("nameInput").value;
+                document.getElementById("output").innerText = name;
+            }
+
+            function checkName() {
+                let name = document.getElementById("nameInput").value;
+
+                if (name === "") {
+                    alert("Enter name");
+                } else if (name.length < 3) {
+                    alert("Name too short");
+                } else {
+                    alert("Hello " + name);
+                }
+            }
+        </script>
+
+    </body>
+
+    </html>
+</body>
+
+</html>
