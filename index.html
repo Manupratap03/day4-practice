@@ -21,11 +21,16 @@
         <h2 id="output"></h2>
 
         <button onclick="checkName()">Check</button>
+        <button onclick="clearInput()">Clear</button>
 
         <script>
             function showName() {
                 let name = document.getElementById("nameInput").value;
                 document.getElementById("output").innerText = name;
+            }
+            function clearInput() {
+                document.getElementById("nameInput").value = "";
+                document.getElementById("output").innerText = "";
             }
 
             function checkName() {
